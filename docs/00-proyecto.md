@@ -13,6 +13,7 @@ TODO: en dos o tres frases, qué intenta hacer el usuario, dónde lo hace hoy y 
 - **Qué es:** TODO: sitio, app o máquina, con su enlace si existe.
 - **Tarea principal que evaluamos:** TODO: la tarea de las pruebas del P2 (por ejemplo, "reservar un cubículo para hoy").
 - **Captura:** TODO: subir a `docs/figma/original.png` y enlazarla aquí: `![Interfaz original](figma/original.png)`
+ahora
 
 ## Qué significa "funcionando" en este proyecto
 
